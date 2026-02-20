@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --background: #f3f6f9;
+  --surface: #ffffff;
+  --surface-muted: #eef3fa;
+  --line: #d5deec;
+  --text: #152238;
+  --muted: #50627f;
+  --accent: #1e66c8;
+  --accent-soft: #99c2ff;
+}
+
+:root[data-theme='dark'] {
+  --background: #09101b;
+  --surface: #111b2a;
+  --surface-muted: #15243a;
+  --line: #263a56;
+  --text: #e9f0ff;
+  --muted: #9eb2d3;
+  --accent: #64a5ff;
+  --accent-soft: #1e66c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at 15% 15%, color-mix(in srgb, var(--accent-soft) 18%, transparent), transparent 40%),
+    radial-gradient(circle at 80% 5%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 35%),
+    var(--background);
+  color: var(--text);
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: color-mix(in srgb, var(--surface) 95%, transparent);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 18px 55px color-mix(in srgb, var(--background) 45%, transparent);
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.dot-default {
+  fill: color-mix(in srgb, var(--accent) 24%, var(--surface));
+  opacity: 0.62;
+  transition: opacity 180ms ease;
+}
+
+.dot-selected {
+  fill: var(--accent);
+  opacity: 1;
+}

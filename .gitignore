@@ -1,0 +1,16 @@
+## .NET build artifacts
+**/bin/
+**/obj/
+
+## Node/Vite artifacts
+**/node_modules/
+**/dist/
+
+## Logs and temp
+*.log
+*.tmp
+*.temp
+
+## IDE / OS
+.DS_Store
+Thumbs.db
